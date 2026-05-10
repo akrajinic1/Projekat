@@ -1,0 +1,86 @@
+@model EVrtic.Models.Odgajatelj
+
+@{
+    ViewData["Title"] = "Detalji odgajatelja";
+}
+
+<div class="teacher-details-page">
+    <div class="teacher-details-card">
+
+        <div class="teacher-details-header">
+            <div>
+                <h1>Detalji odgajatelja</h1>
+                <p>Pregled osnovnih podataka odgajateljskog profila.</p>
+            </div>
+
+            <a asp-action="Index" class="teacher-details-back">
+                ← Nazad na odgajatelje
+            </a>
+        </div>
+
+        <div class="teacher-details-content">
+
+            <div class="teacher-details-left">
+                <div class="teacher-details-avatar">👩‍🏫</div>
+
+                <h2>@Model.ImePrezime</h2>
+                <p>@Model.Email</p>
+            </div>
+
+            <div class="teacher-details-right">
+
+                <div class="teacher-detail-item">
+                    <span>👤</span>
+                    <div>
+                        <small>Ime i prezime</small>
+                        <strong>@Model.ImePrezime</strong>
+                    </div>
+                </div>
+
+                <div class="teacher-detail-item">
+                    <span>✉️</span>
+                    <div>
+                        <small>Email</small>
+                        <strong>@Model.Email</strong>
+                    </div>
+                </div>
+
+                <div class="teacher-detail-item">
+                    <span>🧩</span>
+                    <div>
+                        <small>Uloga</small>
+                        <strong>@Model.Uloga</strong>
+                    </div>
+                </div>
+
+                <div class="teacher-detail-item">
+                    <span>✅</span>
+                    <div>
+                        <small>Status naloga</small>
+                        <strong>@Model.StatusNaloga</strong>
+                    </div>
+                </div>
+
+                <div class="teacher-password-warning">
+                    <span>🔒</span>
+                    <p>
+                        Lozinka se ne prikazuje iz sigurnosnih razloga.
+                    </p>
+                </div>
+
+                <div class="teacher-details-actions">
+                    <a asp-action="Edit" asp-route-id="@Model?.Id" class="teacher-details-edit">
+                        Uredi odgajatelja
+                    </a>
+
+                    <a asp-action="Index" class="teacher-details-list">
+                        Nazad na listu
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</div>

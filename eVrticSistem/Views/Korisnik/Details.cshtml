@@ -1,0 +1,99 @@
+@model EVrtic.Models.Korisnik
+
+@{
+    ViewData["Title"] = "Detalji korisnika";
+}
+
+<div class="user-details-page">
+    <div class="user-details-card">
+
+        <div class="user-details-header">
+            <div>
+                <h1>Detalji korisnika</h1>
+                <p>Pregled osnovnih podataka korisničkog naloga.</p>
+            </div>
+
+            <a asp-action="Index" class="user-details-back">
+                ← Nazad na korisnike
+            </a>
+        </div>
+
+        <div class="user-details-content">
+
+            <div class="user-details-left">
+                <div class="user-details-avatar">
+                    @if (Model.Uloga.ToString() == "RODITELJ")
+                    {
+                        <span>👨‍👩‍👧</span>
+                    }
+                    else if (Model.Uloga.ToString() == "ODGAJATELJ")
+                    {
+                        <span>👩‍🏫</span>
+                    }
+                    else
+                    {
+                        <span>🛡️</span>
+                    }
+                </div>
+
+                <h2>@Model.ImePrezime</h2>
+                <p>@Model.Email</p>
+            </div>
+
+            <div class="user-details-right">
+
+                <div class="user-detail-item">
+                    <span>👤</span>
+                    <div>
+                        <small>Ime i prezime</small>
+                        <strong>@Model.ImePrezime</strong>
+                    </div>
+                </div>
+
+                <div class="user-detail-item">
+                    <span>✉️</span>
+                    <div>
+                        <small>Email</small>
+                        <strong>@Model.Email</strong>
+                    </div>
+                </div>
+
+                <div class="user-detail-item">
+                    <span>🧩</span>
+                    <div>
+                        <small>Uloga</small>
+                        <strong>@Model.Uloga</strong>
+                    </div>
+                </div>
+
+                <div class="user-detail-item">
+                    <span>✅</span>
+                    <div>
+                        <small>Status naloga</small>
+                        <strong>@Model.StatusNaloga</strong>
+                    </div>
+                </div>
+
+                <div class="user-password-warning">
+                    <span>🔒</span>
+                    <p>
+                        Lozinka se ne prikazuje iz sigurnosnih razloga.
+                    </p>
+                </div>
+
+                <div class="user-details-actions">
+                    <a asp-action="Edit" asp-route-id="@Model?.Id" class="user-details-edit">
+                        Uredi korisnika
+                    </a>
+
+                    <a asp-action="Index" class="user-details-list">
+                        Nazad na listu
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</div>

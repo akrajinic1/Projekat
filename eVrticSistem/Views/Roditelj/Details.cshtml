@@ -1,0 +1,86 @@
+@model EVrtic.Models.Roditelj
+
+@{
+    ViewData["Title"] = "Detalji roditelja";
+}
+
+<div class="parent-details-page">
+    <div class="parent-details-card">
+
+        <div class="parent-details-header">
+            <div>
+                <h1>Detalji roditelja</h1>
+                <p>Pregled osnovnih podataka roditeljskog profila.</p>
+            </div>
+
+            <a asp-action="Index" class="parent-details-back">
+                ← Nazad na roditelje
+            </a>
+        </div>
+
+        <div class="parent-details-content">
+
+            <div class="parent-details-left">
+                <div class="parent-details-avatar">👨‍👩‍👧</div>
+
+                <h2>@Model.ImePrezime</h2>
+                <p>@Model.Email</p>
+            </div>
+
+            <div class="parent-details-right">
+
+                <div class="parent-detail-item">
+                    <span>👤</span>
+                    <div>
+                        <small>Ime i prezime</small>
+                        <strong>@Model.ImePrezime</strong>
+                    </div>
+                </div>
+
+                <div class="parent-detail-item">
+                    <span>✉️</span>
+                    <div>
+                        <small>Email</small>
+                        <strong>@Model.Email</strong>
+                    </div>
+                </div>
+
+                <div class="parent-detail-item">
+                    <span>🧩</span>
+                    <div>
+                        <small>Uloga</small>
+                        <strong>@Model.Uloga</strong>
+                    </div>
+                </div>
+
+                <div class="parent-detail-item">
+                    <span>✅</span>
+                    <div>
+                        <small>Status naloga</small>
+                        <strong>@Model.StatusNaloga</strong>
+                    </div>
+                </div>
+
+                <div class="parent-password-warning">
+                    <span>🔒</span>
+                    <p>
+                        Lozinka se ne prikazuje iz sigurnosnih razloga.
+                    </p>
+                </div>
+
+                <div class="parent-details-actions">
+                    <a asp-action="Edit" asp-route-id="@Model?.Id" class="parent-details-edit">
+                        Uredi roditelja
+                    </a>
+
+                    <a asp-action="Index" class="parent-details-list">
+                        Nazad na listu
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</div>

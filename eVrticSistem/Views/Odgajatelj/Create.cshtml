@@ -1,0 +1,56 @@
+@{
+    ViewData["Title"] = "Registracija odgajatelja";
+}
+
+<div class="teacher-edit-page">
+    <div class="teacher-edit-card">
+
+        <div class="teacher-edit-header">
+            <div>
+                <h1>Registracija odgajatelja</h1>
+                <p>Odgajateljski profil se kreira kroz registraciju korisnika.</p>
+            </div>
+
+            <a asp-action="Index" class="teacher-edit-back">
+                ← Nazad na odgajatelje
+            </a>
+        </div>
+
+        <div class="teacher-edit-form">
+            <div class="teacher-edit-grid">
+
+                <div class="teacher-edit-illustration">
+                    <div class="teacher-edit-icon">👩‍🏫</div>
+                    <h2>Odgajateljski nalog</h2>
+                    <p>
+                        Odgajatelj se ne dodaje ručno iz ovog modula.
+                    </p>
+                </div>
+
+                <div class="teacher-edit-fields">
+
+                    <div class="teacher-password-note">
+                        <span>ℹ️</span>
+                        <p>
+                            Odgajatelj kreira nalog putem registracijske forme izborom uloge odgajatelja.
+                            Administrator mu nakon toga može dodijeliti grupu kroz modul grupa.
+                        </p>
+                    </div>
+
+                    <div class="teacher-edit-actions">
+                        <a asp-controller="Korisnik" asp-action="Create" class="teacher-edit-save">
+                            Idi na registraciju
+                        </a>
+
+                        <a asp-action="Index" class="teacher-edit-cancel">
+                            Nazad na listu
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</div>

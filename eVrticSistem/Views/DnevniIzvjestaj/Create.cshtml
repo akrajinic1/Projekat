@@ -1,0 +1,101 @@
+@model EVrtic.Models.DnevniIzvjestaj
+@using EVrtic.Models
+
+@{
+    ViewData["Title"] = "Novi dnevni izvještaj";
+}
+
+<div class="daily-create-page">
+    <div class="daily-create-card">
+
+        <div class="daily-create-header">
+            <div>
+                <h1>Novi dnevni izvještaj</h1>
+                <p>Unesite dnevne podatke o obroku, spavanju, dolasku i aktivnostima djeteta.</p>
+            </div>
+
+            <a asp-action="Index" class="daily-create-back">
+                ← Nazad na izvještaje
+            </a>
+        </div>
+
+        <form asp-action="Create" method="post" class="daily-create-form">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <div class="daily-form-grid">
+
+                <div class="daily-form-group">
+                    <label asp-for="DijeteId">Dijete</label>
+                    <select asp-for="DijeteId" asp-items="ViewBag.DijeteId">
+                        <option value="">Odaberite dijete</option>
+                    </select>
+                    <span asp-validation-for="DijeteId" class="text-danger"></span>
+                </div>
+
+                <div class="daily-form-group">
+                    <label asp-for="Datum">Datum izvještaja</label>
+                    <input asp-for="Datum" type="date" />
+                    <span asp-validation-for="Datum" class="text-danger"></span>
+                </div>
+
+                <div class="daily-form-group">
+                    <label asp-for="Obrok">Obrok</label>
+                    <input asp-for="Obrok" placeholder="npr. Supa, riža, voće" />
+                    <span asp-validation-for="Obrok" class="text-danger"></span>
+                </div>
+
+                <div class="daily-form-group">
+                    <label asp-for="StatusObroka">Status obroka</label>
+                    <select asp-for="StatusObroka" asp-items="Html.GetEnumSelectList<StatusObroka>()">
+                        <option value="">Odaberite status obroka</option>
+                    </select>
+                    <span asp-validation-for="StatusObroka" class="text-danger"></span>
+                </div>
+
+                <div class="daily-form-group">
+                    <label asp-for="SpavanjeMinuta">Spavanje u minutama</label>
+                    <input asp-for="SpavanjeMinuta" type="number" min="0" placeholder="npr. 90" />
+                    <span asp-validation-for="SpavanjeMinuta" class="text-danger"></span>
+                </div>
+
+                <div class="daily-form-group">
+                    <label asp-for="VrijemeDolaska">Vrijeme dolaska</label>
+                    <input asp-for="VrijemeDolaska" type="time" />
+                    <span asp-validation-for="VrijemeDolaska" class="text-danger"></span>
+                </div>
+
+                <div class="daily-form-group">
+                    <label asp-for="VrijemeOdlaska">Vrijeme odlaska</label>
+                    <input asp-for="VrijemeOdlaska" type="time" />
+                    <span asp-validation-for="VrijemeOdlaska" class="text-danger"></span>
+                </div>
+
+                <input asp-for="DatumKreiranja" type="hidden" value="@DateTime.Now.ToString("yyyy-MM-ddTHH:mm:ss")" />
+
+            </div>
+
+            <div class="daily-form-group full-width">
+                <label asp-for="NapomenaAktivnosti">Napomena / aktivnosti</label>
+                <textarea asp-for="NapomenaAktivnosti" rows="5" placeholder="Unesite napomene o ponašanju, aktivnostima, raspoloženju ili dodatne informacije za roditelja."></textarea>
+                <span asp-validation-for="NapomenaAktivnosti" class="text-danger"></span>
+            </div>
+
+            <div class="daily-create-actions">
+                <a asp-action="Index" class="daily-cancel-button">
+                    Odustani
+                </a>
+
+                <button type="submit" class="daily-save-button">
+                    Sačuvaj izvještaj
+                </button>
+            </div>
+        </form>
+
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

@@ -1,0 +1,73 @@
+@model EVrtic.Models.Dijete
+
+@{
+    ViewData["Title"] = "Novi identifikacioni kod";
+}
+
+<div class="child-create-page">
+    <div class="child-create-card">
+
+        <div class="child-create-header">
+            <div>
+                <h1>Novi identifikacioni kod</h1>
+                <p>Kreiranje pristupnog koda za povezivanje roditelja sa djetetom.</p>
+            </div>
+
+            <a asp-action="Index" class="child-create-back">
+                ← Nazad
+            </a>
+        </div>
+
+        <form asp-action="Create" method="post" class="child-create-form">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <div class="child-form-grid">
+
+                <div class="child-form-illustration">
+                    <div class="child-form-icon">🔑</div>
+
+                    <h2>Pristupni kod</h2>
+
+                    <p>
+                        Kod se koristi pri registraciji roditelja.
+                    </p>
+                </div>
+
+                <div class="child-form-fields">
+
+                    <div class="child-form-group full-child-width">
+                        <label asp-for="IdentifikacioniKod">Identifikacioni kod</label>
+                        <input asp-for="IdentifikacioniKod" placeholder="Unesite identifikacioni kod" />
+                        <span asp-validation-for="IdentifikacioniKod" class="text-danger"></span>
+                    </div>
+
+                    <div class="child-checkbox-box">
+                        <label>
+                            <input asp-for="Aktivno" checked />
+                            Aktivan kod
+                        </label>
+                    </div>
+
+                    <div class="child-create-actions">
+                        <a asp-action="Index" class="child-cancel-button">
+                            Odustani
+                        </a>
+
+                        <button type="submit" class="child-save-button">
+                            Sačuvaj
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+        </form>
+
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

@@ -1,0 +1,86 @@
+@model IEnumerable<EVrtic.Models.Odgajatelj>
+
+@{
+    ViewData["Title"] = "Odgajatelji";
+}
+
+<div class="teacher-list-page">
+    <div class="teacher-list-card">
+
+        <div class="teacher-list-header">
+            <div>
+                <h1>Odgajatelji</h1>
+                <p>Pregled odgajateljskih profila i statusa korisničkih naloga.</p>
+            </div>
+        </div>
+
+        @if (!Model.Any())
+        {
+            <div class="teacher-list-empty">
+                <div class="teacher-list-empty-icon">👩‍🏫</div>
+                <h2>Nema odgajatelja</h2>
+                <p>Trenutno ne postoji nijedan odgajateljski profil u sistemu.</p>
+
+                <p class="teacher-list-empty-info">
+                    Odgajateljski profili se kreiraju kroz registraciju korisnika, a administrator im kasnije dodjeljuje grupu.
+                </p>
+            </div>
+        }
+        else
+        {
+            <div class="teacher-list-grid">
+                @foreach (var item in Model)
+                {
+                    <div class="teacher-list-item-card">
+
+                        <div class="teacher-list-top">
+                            <div class="teacher-list-avatar">👩‍🏫</div>
+
+                            <div>
+                                <h3>@item.ImePrezime</h3>
+                                <p>@item.Email</p>
+                            </div>
+                        </div>
+
+                        <div class="teacher-list-info-box">
+                            <span>🧩</span>
+                            <div>
+                                <small>Uloga</small>
+                                <strong>@item.Uloga</strong>
+                            </div>
+                        </div>
+
+                        <div class="teacher-list-info-box">
+                            <span>✅</span>
+                            <div>
+                                <small>Status naloga</small>
+                                <strong>@item.StatusNaloga</strong>
+                            </div>
+                        </div>
+
+                        <div class="teacher-list-note">
+                            <span>🔒</span>
+                            <p>Lozinka se ne prikazuje iz sigurnosnih razloga.</p>
+                        </div>
+
+                        <div class="teacher-list-actions">
+                            <a asp-action="Details" asp-route-id="@item.Id" class="teacher-list-details">
+                                Detalji
+                            </a>
+
+                            <a asp-action="Edit" asp-route-id="@item.Id" class="teacher-list-edit">
+                                Uredi
+                            </a>
+
+                            <a asp-action="Delete" asp-route-id="@item.Id" class="teacher-list-delete">
+                                Obriši
+                            </a>
+                        </div>
+
+                    </div>
+                }
+            </div>
+        }
+
+    </div>
+</div>

@@ -1,0 +1,69 @@
+@model EVrtic.Models.Grupa
+
+@{
+    ViewData["Title"] = "Obriši grupu";
+}
+
+<div class="group-delete-page">
+    <div class="group-delete-card">
+
+        <div class="group-delete-header">
+            <div>
+                <h1>Obriši grupu</h1>
+                <p>Provjerite podatke prije trajnog brisanja grupe iz sistema.</p>
+            </div>
+
+            <a asp-action="Index" class="group-delete-back">
+                ← Nazad na grupe
+            </a>
+        </div>
+
+        <div class="group-delete-content">
+
+            <div class="group-delete-warning">
+                <div class="group-delete-icon">⚠️</div>
+                <h2>Da li ste sigurni?</h2>
+                <p>
+                    Ova akcija će obrisati grupu iz sistema. Ako je grupa povezana sa djecom
+                    ili odgajateljem, provjerite da li je brisanje zaista potrebno.
+                </p>
+            </div>
+
+            <div class="group-delete-info">
+
+                <div class="group-delete-item">
+                    <span>🏫</span>
+                    <div>
+                        <small>Naziv grupe</small>
+                        <strong>@Model.ImeGrupe</strong>
+                    </div>
+                </div>
+
+                <div class="group-delete-item">
+                    <span>👩‍🏫</span>
+                    <div>
+                        <small>Odgajatelj</small>
+                        <strong>
+                            @(Model.Odgajatelj != null ? Model.Odgajatelj.Email : "Nije dodijeljen")
+                        </strong>
+                    </div>
+                </div>
+
+                <form asp-action="Delete" method="post" class="group-delete-actions">
+                    <input type="hidden" asp-for="Id" />
+
+                    <a asp-action="Index" class="group-delete-cancel">
+                        Odustani
+                    </a>
+
+                    <button type="submit" class="group-delete-confirm">
+                        Obriši grupu
+                    </button>
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+</div>

@@ -1,0 +1,121 @@
+@model IEnumerable<EVrtic.Models.DnevniIzvjestaj>
+
+@{
+    ViewData["Title"] = "Dnevni izvještaji";
+}
+
+<div class="daily-page">
+    <div class="daily-card">
+
+        <div class="daily-header">
+            <div>
+                <h1>Dnevni izvještaji</h1>
+                <p>Pregled dnevnih aktivnosti, obroka, spavanja i dolazaka djece.</p>
+            </div>
+
+            <a asp-action="Create" class="daily-add-button">
+                + Novi izvještaj
+            </a>
+        </div>
+
+        @if (!Model.Any())
+        {
+            <div class="daily-empty">
+                <div class="daily-empty-icon">📄</div>
+                <h2>Nema unesenih izvještaja</h2>
+                <p>Trenutno ne postoji nijedan dnevni izvještaj u sistemu.</p>
+
+                <a asp-action="Create" class="daily-empty-button">
+                    Kreiraj prvi izvještaj
+                </a>
+            </div>
+        }
+        else
+        {
+            <div class="daily-grid">
+                @foreach (var item in Model)
+                {
+                    <div class="daily-report-card">
+
+                        <div class="daily-report-top">
+                            <div>
+                                <h3>
+                                    @(item.Dijete != null ? item.Dijete.IdentifikacioniKod : "Dijete")
+                                </h3>
+
+                                <p>
+                                    @item.Datum.ToString("dd.MM.yyyy.")
+                                </p>
+                            </div>
+
+                            <div class="daily-status">
+                                @item.StatusObroka
+                            </div>
+                        </div>
+
+                        <div class="daily-info-grid">
+                            <div class="daily-info-item">
+                                <span>🍽️</span>
+                                <div>
+                                    <small>Obrok</small>
+                                    <strong>@item.Obrok</strong>
+                                </div>
+                            </div>
+
+                            <div class="daily-info-item">
+                                <span>😴</span>
+                                <div>
+                                    <small>Spavanje</small>
+                                    <strong>@item.SpavanjeMinuta min</strong>
+                                </div>
+                            </div>
+
+                            <div class="daily-info-item">
+                                <span>🟢</span>
+                                <div>
+                                    <small>Dolazak</small>
+                                    <strong>
+                                        @(item.VrijemeDolaska.HasValue ? item.VrijemeDolaska.Value.ToString(@"hh\:mm") : "-")
+                                    </strong>
+                                </div>
+                            </div>
+
+                            <div class="daily-info-item">
+                                <span>🔵</span>
+                                <div>
+                                    <small>Odlazak</small>
+                                    <strong>
+                                        @(item.VrijemeOdlaska.HasValue ? item.VrijemeOdlaska.Value.ToString(@"hh\:mm") : "-")
+                                    </strong>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="daily-note">
+                            <small>Napomena / aktivnosti</small>
+                            <p>
+                                @(string.IsNullOrWhiteSpace(item.NapomenaAktivnosti) ? "Nema dodatnih napomena." : item.NapomenaAktivnosti)
+                            </p>
+                        </div>
+
+                        <div class="daily-actions">
+                            <a asp-action="Details" asp-route-id="@item.Id" class="daily-details">
+                                Detalji
+                            </a>
+
+                            <a asp-action="Edit" asp-route-id="@item.Id" class="daily-edit">
+                                Uredi
+                            </a>
+
+                            <a asp-action="Delete" asp-route-id="@item.Id" class="daily-delete">
+                                Obriši
+                            </a>
+                        </div>
+
+                    </div>
+                }
+            </div>
+        }
+
+    </div>
+</div>

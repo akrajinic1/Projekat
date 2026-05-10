@@ -1,0 +1,92 @@
+@model EVrtic.Models.Roditelj
+
+@{
+    ViewData["Title"] = "Obriši roditelja";
+}
+
+<div class="parent-delete-page">
+    <div class="parent-delete-card">
+
+        <div class="parent-delete-header">
+            <div>
+                <h1>Obriši roditelja</h1>
+                <p>Provjerite podatke prije brisanja roditeljskog profila iz sistema.</p>
+            </div>
+
+            <a asp-action="Index" class="parent-delete-back">
+                ← Nazad na roditelje
+            </a>
+        </div>
+
+        <div class="parent-delete-content">
+
+            <div class="parent-delete-warning">
+                <div class="parent-delete-icon">⚠️</div>
+
+                <h2>Da li ste sigurni?</h2>
+
+                <p>
+                    Ova akcija će obrisati roditeljski profil iz sistema. Prije brisanja provjerite
+                    da li je roditelj povezan sa profilom djeteta ili drugim podacima.
+                </p>
+            </div>
+
+            <div class="parent-delete-info">
+
+                <div class="parent-delete-item">
+                    <span>👨‍👩‍👧</span>
+                    <div>
+                        <small>Ime i prezime</small>
+                        <strong>@Model.ImePrezime</strong>
+                    </div>
+                </div>
+
+                <div class="parent-delete-item">
+                    <span>✉️</span>
+                    <div>
+                        <small>Email</small>
+                        <strong>@Model.Email</strong>
+                    </div>
+                </div>
+
+                <div class="parent-delete-item">
+                    <span>🧩</span>
+                    <div>
+                        <small>Uloga</small>
+                        <strong>@Model.Uloga</strong>
+                    </div>
+                </div>
+
+                <div class="parent-delete-item">
+                    <span>✅</span>
+                    <div>
+                        <small>Status naloga</small>
+                        <strong>@Model.StatusNaloga</strong>
+                    </div>
+                </div>
+
+                <div class="parent-delete-note">
+                    <span>🔒</span>
+                    <p>
+                        Lozinka se ne prikazuje iz sigurnosnih razloga.
+                    </p>
+                </div>
+
+                <form asp-action="Delete" method="post" class="parent-delete-actions">
+                    <input type="hidden" asp-for="Id" />
+
+                    <a asp-action="Index" class="parent-delete-cancel">
+                        Odustani
+                    </a>
+
+                    <button type="submit" class="parent-delete-confirm">
+                        Obriši roditelja
+                    </button>
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+</div>

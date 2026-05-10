@@ -1,0 +1,110 @@
+@model EVrtic.Models.Grupa
+
+@{
+    ViewData["Title"] = "Detalji grupe";
+}
+
+<div class="group-details-page">
+    <div class="group-details-card">
+
+        <div class="group-details-header">
+            <div>
+                <h1>Detalji grupe</h1>
+                <p>Pregled osnovnih podataka o grupi i djece koja joj pripadaju.</p>
+            </div>
+
+            <a asp-action="Index" class="group-details-back">
+                ← Nazad na grupe
+            </a>
+        </div>
+
+        <div class="group-details-content">
+
+            <div class="group-details-left">
+                <div class="group-details-icon">🏫</div>
+                <h2>@Model.ImeGrupe</h2>
+                <p>Vrtićka grupa</p>
+            </div>
+
+            <div class="group-details-right">
+
+                <div class="group-detail-item">
+                    <span>🏷️</span>
+                    <div>
+                        <small>Naziv grupe</small>
+                        <strong>@Model.ImeGrupe</strong>
+                    </div>
+                </div>
+
+                <div class="group-detail-item">
+                    <span>👩‍🏫</span>
+                    <div>
+                        <small>Odgajatelj</small>
+                        <strong>
+                            @(Model.Odgajatelj != null ? Model.Odgajatelj.Email : "Nije dodijeljen")
+                        </strong>
+                    </div>
+                </div>
+
+                <div class="group-details-actions">
+                    <a asp-action="Edit" asp-route-id="@Model?.Id" class="group-details-edit">
+                        Uredi grupu
+                    </a>
+
+                    <a asp-action="Index" class="group-details-list">
+                        Nazad na listu
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="group-children-section">
+            <div class="group-children-header">
+                <div>
+                    <h2>Djeca u grupi</h2>
+                    <p>Pregled djece koja su trenutno raspoređena u ovu grupu.</p>
+                </div>
+
+                <div class="group-children-count">
+                    @(Model.Djeca != null ? Model.Djeca.Count() : 0) djece
+                </div>
+            </div>
+
+            @if (Model.Djeca == null || !Model.Djeca.Any())
+            {
+                <div class="group-children-empty">
+                    <div>👧</div>
+                    <h3>U ovoj grupi trenutno nema djece</h3>
+                    <p>Djeca će se ovdje prikazati nakon što se pri kreiranju djeteta odabere ova grupa.</p>
+                </div>
+            }
+            else
+            {
+                <div class="group-children-grid">
+                    @foreach (var dijete in Model.Djeca)
+                    {
+                        <div class="group-child-card">
+                            <div class="group-child-avatar">👶</div>
+
+                            <div class="group-child-info">
+                                <h3>@dijete.ImePrezime</h3>
+
+                                <p>
+                                    Identifikacioni kod:
+                                    <strong>@dijete.IdentifikacioniKod</strong>
+                                </p>
+                            </div>
+
+                            <a asp-controller="Dijete" asp-action="Details" asp-route-id="@dijete.Id" class="group-child-details">
+                                →
+                            </a>
+                        </div>
+                    }
+                </div>
+            }
+        </div>
+
+    </div>
+</div>

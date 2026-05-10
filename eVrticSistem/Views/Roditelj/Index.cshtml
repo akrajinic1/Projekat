@@ -1,0 +1,86 @@
+@model IEnumerable<EVrtic.Models.Roditelj>
+
+@{
+    ViewData["Title"] = "Roditelji";
+}
+
+<div class="parent-list-page">
+    <div class="parent-list-card">
+
+        <div class="parent-list-header">
+            <div>
+                <h1>Roditelji</h1>
+                <p>Pregled roditeljskih profila koji su kreirani registracijom putem identifikacionog koda djeteta.</p>
+            </div>
+        </div>
+
+        @if (!Model.Any())
+        {
+            <div class="parent-list-empty">
+                <div class="parent-list-empty-icon">👨‍👩‍👧</div>
+                <h2>Nema roditelja</h2>
+                <p>Trenutno ne postoji nijedan roditeljski profil u sistemu.</p>
+
+                <p class="parent-list-empty-info">
+                    Roditeljski profili se ne dodaju ručno. Roditelj se registruje samostalno pomoću identifikacionog koda djeteta.
+                </p>
+            </div>
+        }
+        else
+        {
+            <div class="parent-list-grid">
+                @foreach (var item in Model)
+                {
+                    <div class="parent-list-item-card">
+
+                        <div class="parent-list-top">
+                            <div class="parent-list-avatar">👨‍👩‍👧</div>
+
+                            <div>
+                                <h3>@item.ImePrezime</h3>
+                                <p>@item.Email</p>
+                            </div>
+                        </div>
+
+                        <div class="parent-list-info-box">
+                            <span>🧩</span>
+                            <div>
+                                <small>Uloga</small>
+                                <strong>@item.Uloga</strong>
+                            </div>
+                        </div>
+
+                        <div class="parent-list-info-box">
+                            <span>✅</span>
+                            <div>
+                                <small>Status naloga</small>
+                                <strong>@item.StatusNaloga</strong>
+                            </div>
+                        </div>
+
+                        <div class="parent-list-note">
+                            <span>🔒</span>
+                            <p>Lozinka se ne prikazuje iz sigurnosnih razloga.</p>
+                        </div>
+
+                        <div class="parent-list-actions">
+                            <a asp-action="Details" asp-route-id="@item.Id" class="parent-list-details">
+                                Detalji
+                            </a>
+
+                            <a asp-action="Edit" asp-route-id="@item.Id" class="parent-list-edit">
+                                Uredi
+                            </a>
+
+                            <a asp-action="Delete" asp-route-id="@item.Id" class="parent-list-delete">
+                                Obriši
+                            </a>
+                        </div>
+
+                    </div>
+                }
+            </div>
+        }
+
+    </div>
+</div>

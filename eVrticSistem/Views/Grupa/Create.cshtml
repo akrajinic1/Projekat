@@ -1,0 +1,73 @@
+@model EVrtic.Models.Grupa
+
+@{
+    ViewData["Title"] = "Nova grupa";
+}
+
+<div class="group-create-page">
+    <div class="group-create-card">
+
+        <div class="group-create-header">
+            <div>
+                <h1>Nova grupa</h1>
+                <p>Dodajte novu vrtićku grupu i dodijelite joj odgajatelja.</p>
+            </div>
+
+            <a asp-action="Index" class="group-create-back">
+                ← Nazad na grupe
+            </a>
+        </div>
+
+        <form asp-action="Create" method="post" class="group-create-form">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <div class="group-form-grid">
+
+                <div class="group-form-illustration">
+                    <div class="group-form-icon">🏫</div>
+                    <h2>Kreiranje grupe</h2>
+                    <p>
+                        Grupa predstavlja organizacionu cjelinu djece u vrtiću.
+                        Svakoj grupi se može dodijeliti odgovarajući odgajatelj.
+                    </p>
+                </div>
+
+                <div class="group-form-fields">
+
+                    <div class="group-form-group">
+                        <label asp-for="ImeGrupe">Naziv grupe</label>
+                        <input asp-for="ImeGrupe" placeholder="npr. Leptirići" />
+                        <span asp-validation-for="ImeGrupe" class="text-danger"></span>
+                    </div>
+
+                    <div class="group-form-group">
+                        <label asp-for="OdgajateljId">Odgajatelj</label>
+                        <select asp-for="OdgajateljId" asp-items="ViewBag.OdgajateljId">
+                            <option value="">Odaberite odgajatelja</option>
+                        </select>
+                        <span asp-validation-for="OdgajateljId" class="text-danger"></span>
+                    </div>
+
+                    <div class="group-create-actions">
+                        <a asp-action="Index" class="group-cancel-button">
+                            Odustani
+                        </a>
+
+                        <button type="submit" class="group-save-button">
+                            Sačuvaj grupu
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+        </form>
+
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

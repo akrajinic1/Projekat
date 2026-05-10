@@ -1,0 +1,92 @@
+@model EVrtic.Models.Odgajatelj
+
+@{
+    ViewData["Title"] = "Obriši odgajatelja";
+}
+
+<div class="teacher-delete-page">
+    <div class="teacher-delete-card">
+
+        <div class="teacher-delete-header">
+            <div>
+                <h1>Obriši odgajatelja</h1>
+                <p>Provjerite podatke prije brisanja odgajateljskog profila iz sistema.</p>
+            </div>
+
+            <a asp-action="Index" class="teacher-delete-back">
+                ← Nazad na odgajatelje
+            </a>
+        </div>
+
+        <div class="teacher-delete-content">
+
+            <div class="teacher-delete-warning">
+                <div class="teacher-delete-icon">⚠️</div>
+
+                <h2>Da li ste sigurni?</h2>
+
+                <p>
+                    Ova akcija će obrisati odgajateljski profil iz sistema. Prije brisanja provjerite
+                    da li je odgajatelj dodijeljen nekoj grupi.
+                </p>
+            </div>
+
+            <div class="teacher-delete-info">
+
+                <div class="teacher-delete-item">
+                    <span>👩‍🏫</span>
+                    <div>
+                        <small>Ime i prezime</small>
+                        <strong>@Model.ImePrezime</strong>
+                    </div>
+                </div>
+
+                <div class="teacher-delete-item">
+                    <span>✉️</span>
+                    <div>
+                        <small>Email</small>
+                        <strong>@Model.Email</strong>
+                    </div>
+                </div>
+
+                <div class="teacher-delete-item">
+                    <span>🧩</span>
+                    <div>
+                        <small>Uloga</small>
+                        <strong>@Model.Uloga</strong>
+                    </div>
+                </div>
+
+                <div class="teacher-delete-item">
+                    <span>✅</span>
+                    <div>
+                        <small>Status naloga</small>
+                        <strong>@Model.StatusNaloga</strong>
+                    </div>
+                </div>
+
+                <div class="teacher-delete-note">
+                    <span>🔒</span>
+                    <p>
+                        Lozinka se ne prikazuje iz sigurnosnih razloga.
+                    </p>
+                </div>
+
+                <form asp-action="Delete" method="post" class="teacher-delete-actions">
+                    <input type="hidden" asp-for="Id" />
+
+                    <a asp-action="Index" class="teacher-delete-cancel">
+                        Odustani
+                    </a>
+
+                    <button type="submit" class="teacher-delete-confirm">
+                        Obriši odgajatelja
+                    </button>
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+</div>

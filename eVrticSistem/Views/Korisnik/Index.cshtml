@@ -1,0 +1,98 @@
+@model IEnumerable<EVrtic.Models.Korisnik>
+
+@{
+    ViewData["Title"] = "Korisnici";
+}
+
+<div class="user-page">
+    <div class="user-card">
+
+        <div class="user-header">
+            <div>
+                <h1>Korisnici</h1>
+                <p>Pregled korisničkih naloga, uloga i statusa u sistemu.</p>
+            </div>
+
+            <a asp-action="Create" class="user-add-button">
+                + Novi korisnik
+            </a>
+        </div>
+
+        @if (!Model.Any())
+        {
+            <div class="user-empty">
+                <div class="user-empty-icon">👤</div>
+                <h2>Nema korisnika</h2>
+                <p>Trenutno ne postoji nijedan korisnički nalog u sistemu.</p>
+
+                <a asp-action="Create" class="user-empty-button">
+                    Dodaj prvog korisnika
+                </a>
+            </div>
+        }
+        else
+        {
+            <div class="user-grid">
+                @foreach (var item in Model)
+                {
+                    <div class="user-list-card">
+
+                        <div class="user-list-top">
+                            <div class="user-avatar-card">
+                                @if (item.Uloga.ToString() == "RODITELJ")
+                                {
+                                    <span>👨‍👩‍👧</span>
+                                }
+                                else if (item.Uloga.ToString() == "ODGAJATELJ")
+                                {
+                                    <span>👩‍🏫</span>
+                                }
+                                else
+                                {
+                                    <span>🛡️</span>
+                                }
+                            </div>
+
+                            <div>
+                                <h3>@item.ImePrezime</h3>
+                                <p>@item.Email</p>
+                            </div>
+                        </div>
+
+                        <div class="user-info-box">
+                            <span>🧩</span>
+                            <div>
+                                <small>Uloga</small>
+                                <strong>@item.Uloga</strong>
+                            </div>
+                        </div>
+
+                        <div class="user-info-box">
+                            <span>✅</span>
+                            <div>
+                                <small>Status naloga</small>
+                                <strong>@item.StatusNaloga</strong>
+                            </div>
+                        </div>
+
+                        <div class="user-actions">
+                            <a asp-action="Details" asp-route-id="@item.Id" class="user-details">
+                                Detalji
+                            </a>
+
+                            <a asp-action="Edit" asp-route-id="@item.Id" class="user-edit">
+                                Uredi
+                            </a>
+
+                            <a asp-action="Delete" asp-route-id="@item.Id" class="user-delete">
+                                Obriši
+                            </a>
+                        </div>
+
+                    </div>
+                }
+            </div>
+        }
+
+    </div>
+</div>

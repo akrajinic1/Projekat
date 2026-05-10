@@ -1,0 +1,99 @@
+@model EVrtic.Models.Korisnik
+@using EVrtic.Models
+
+@{
+    ViewData["Title"] = "Uredi korisnika";
+}
+
+<div class="user-edit-page">
+    <div class="user-edit-card">
+
+        <div class="user-edit-header">
+            <div>
+                <h1>Uredi korisnika</h1>
+                <p>Izmijenite osnovne podatke, ulogu i status korisničkog naloga.</p>
+            </div>
+
+            <a asp-action="Index" class="user-edit-back">
+                ← Nazad na korisnike
+            </a>
+        </div>
+
+        <form asp-action="Edit" method="post" class="user-edit-form">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <input type="hidden" asp-for="Id" />
+            <input type="hidden" asp-for="LozinkaHash" />
+
+            <div class="user-edit-grid">
+
+                <div class="user-edit-illustration">
+                    <div class="user-edit-icon">👤</div>
+                    <h2>Uređivanje naloga</h2>
+                    <p>
+                        Ovdje administrator može promijeniti osnovne podatke korisnika,
+                        njegovu ulogu i status naloga.
+                    </p>
+                </div>
+
+                <div class="user-edit-fields">
+
+                    <div class="user-edit-group">
+                        <label asp-for="ImePrezime">Ime i prezime</label>
+                        <input asp-for="ImePrezime" placeholder="Unesite ime i prezime" />
+                        <span asp-validation-for="ImePrezime" class="text-danger"></span>
+                    </div>
+
+                    <div class="user-edit-group">
+                        <label asp-for="Email">Email</label>
+                        <input asp-for="Email" placeholder="Unesite email adresu" />
+                        <span asp-validation-for="Email" class="text-danger"></span>
+                    </div>
+
+                    <div class="user-edit-group">
+                        <label asp-for="Uloga">Uloga</label>
+                        <select asp-for="Uloga" asp-items="Html.GetEnumSelectList<Uloga>()">
+                            <option value="">Odaberite ulogu</option>
+                        </select>
+                        <span asp-validation-for="Uloga" class="text-danger"></span>
+                    </div>
+
+                    <div class="user-edit-group">
+                        <label asp-for="StatusNaloga">Status naloga</label>
+                        <select asp-for="StatusNaloga" asp-items="Html.GetEnumSelectList<StatusNaloga>()">
+                            <option value="">Odaberite status naloga</option>
+                        </select>
+                        <span asp-validation-for="StatusNaloga" class="text-danger"></span>
+                    </div>
+
+                    <div class="user-password-note">
+                        <span>🔒</span>
+                        <p>
+                            Lozinka se ne prikazuje i ne uređuje na ovoj formi.
+                            Promjena lozinke treba biti posebna funkcionalnost.
+                        </p>
+                    </div>
+
+                    <div class="user-edit-actions">
+                        <a asp-action="Index" class="user-edit-cancel">
+                            Odustani
+                        </a>
+
+                        <button type="submit" class="user-edit-save">
+                            Sačuvaj izmjene
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+        </form>
+
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

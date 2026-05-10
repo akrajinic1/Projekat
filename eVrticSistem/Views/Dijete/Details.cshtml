@@ -1,0 +1,104 @@
+@model EVrtic.Models.Dijete
+
+@{
+    ViewData["Title"] = "Detalji djeteta";
+}
+
+<div class="child-details-page">
+    <div class="child-details-card">
+
+        <div class="child-details-header">
+            <div>
+                <h1>Detalji djeteta</h1>
+                <p>Pregled osnovnih podataka o djetetu, grupi i povezanom roditelju.</p>
+            </div>
+
+            <a asp-action="Index" class="child-details-back">
+                ← Nazad na djecu
+            </a>
+        </div>
+
+        <div class="child-details-content">
+
+            <div class="child-details-left">
+                <div class="child-details-avatar">👶</div>
+                <h2>@Model.ImePrezime</h2>
+
+                <p>
+                    @(Model.Aktivno ? "Aktivan profil" : "Neaktivan profil")
+                </p>
+            </div>
+
+            <div class="child-details-right">
+
+                <div class="child-detail-item">
+                    <span>👤</span>
+                    <div>
+                        <small>Ime i prezime</small>
+                        <strong>@Model.ImePrezime</strong>
+                    </div>
+                </div>
+
+                <div class="child-detail-item">
+                    <span>🔑</span>
+                    <div>
+                        <small>Identifikacioni kod</small>
+                        <strong>@Model.IdentifikacioniKod</strong>
+                    </div>
+                </div>
+
+                <div class="child-detail-item">
+                    <span>🏫</span>
+                    <div>
+                        <small>Grupa</small>
+                        <strong>
+                            @(Model.Grupa != null ? Model.Grupa.ImeGrupe : "Nije dodijeljena")
+                        </strong>
+                    </div>
+                </div>
+
+                <div class="child-detail-item">
+                    <span>👨‍👩‍👧</span>
+                    <div>
+                        <small>Roditelj</small>
+                        <strong>
+                            @(Model.Roditelj != null ? Model.Roditelj.Email : "Nije dodijeljen")
+                        </strong>
+                    </div>
+                </div>
+
+                <div class="child-detail-item">
+                    <span>✅</span>
+                    <div>
+                        <small>Status profila</small>
+                        <strong>
+                            @(Model.Aktivno ? "Aktivan" : "Neaktivan")
+                        </strong>
+                    </div>
+                </div>
+
+                <div class="child-details-note">
+                    <h3>Dodatna napomena</h3>
+                    <p>
+                        @(string.IsNullOrWhiteSpace(Model.DodatnaNapomena)
+                            ? "Nema dodatnih napomena."
+                            : Model.DodatnaNapomena)
+                    </p>
+                </div>
+
+                <div class="child-details-actions">
+                    <a asp-action="Edit" asp-route-id="@Model?.Id" class="child-details-edit">
+                        Uredi dijete
+                    </a>
+
+                    <a asp-action="Index" class="child-details-list">
+                        Nazad na listu
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</div>

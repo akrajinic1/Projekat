@@ -1,0 +1,56 @@
+@{
+    ViewData["Title"] = "Registracija roditelja";
+}
+
+<div class="parent-edit-page">
+    <div class="parent-edit-card">
+
+        <div class="parent-edit-header">
+            <div>
+                <h1>Registracija roditelja</h1>
+                <p>Roditeljski profil se kreira kroz registraciju korisnika.</p>
+            </div>
+
+            <a asp-action="Index" class="parent-edit-back">
+                ← Nazad na roditelje
+            </a>
+        </div>
+
+        <div class="parent-edit-form">
+            <div class="parent-edit-grid">
+
+                <div class="parent-edit-illustration">
+                    <div class="parent-edit-icon">👨‍👩‍👧</div>
+                    <h2>Roditeljski nalog</h2>
+                    <p>
+                        Roditelj se ne dodaje ručno iz administracije.
+                    </p>
+                </div>
+
+                <div class="parent-edit-fields">
+
+                    <div class="parent-password-note">
+                        <span>ℹ️</span>
+                        <p>
+                            Roditelj kreira nalog putem registracijske forme i unosi identifikacioni kod djeteta.
+                            Nakon toga sistem povezuje roditelja sa odgovarajućim profilom djeteta.
+                        </p>
+                    </div>
+
+                    <div class="parent-edit-actions">
+                        <a asp-controller="Korisnik" asp-action="Create" class="parent-edit-save">
+                            Idi na registraciju
+                        </a>
+
+                        <a asp-action="Index" class="parent-edit-cancel">
+                            Nazad na listu
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</div>

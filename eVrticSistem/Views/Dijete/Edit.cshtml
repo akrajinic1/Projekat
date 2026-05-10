@@ -1,0 +1,144 @@
+@model EVrtic.Models.Dijete
+
+@{
+    ViewData["Title"] = "Uredi podatke o djetetu";
+
+    var jeAdmin = User.IsInRole("ADMINISTRATOR");
+    var jeRoditelj = User.IsInRole("RODITELJ");
+}
+
+<div class="child-create-page">
+    <div class="child-create-card">
+
+        <div class="child-create-header">
+            <div>
+                <h1>Uredi podatke o djetetu</h1>
+                <p>
+                    Pregled i uređivanje podataka o djetetu. Dostupna polja zavise od uloge korisnika.
+                </p>
+            </div>
+
+            <a asp-action="Index" class="child-create-back">
+                ← Nazad na djecu
+            </a>
+        </div>
+
+        <form asp-action="Edit" method="post" class="child-create-form">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <input type="hidden" asp-for="Id" />
+
+            <div class="child-form-grid">
+
+                <div class="child-form-illustration">
+                    <div class="child-form-icon">👶</div>
+
+                    <h2>Profil djeteta</h2>
+
+                    <p>
+                        Identifikacioni kod se ne mijenja. Roditelj uređuje osnovne podatke,
+                        a administrator upravlja grupom, roditeljem i statusom profila.
+                    </p>
+                </div>
+
+                <div class="child-form-fields">
+
+                    <div class="child-form-group">
+                        <label asp-for="IdentifikacioniKod">Identifikacioni kod</label>
+                        <input asp-for="IdentifikacioniKod" readonly />
+                        <span asp-validation-for="IdentifikacioniKod" class="text-danger"></span>
+                    </div>
+
+                    <div class="child-form-group">
+                        <label asp-for="ImePrezime">Ime i prezime djeteta</label>
+                        <input asp-for="ImePrezime"
+                               placeholder="Unesite ime i prezime djeteta"
+                               readonly="@(!jeRoditelj)" />
+                        <span asp-validation-for="ImePrezime" class="text-danger"></span>
+                    </div>
+
+                    <div class="child-form-group">
+                        <label asp-for="GrupaId">Grupa</label>
+
+                        <select asp-for="GrupaId"
+                                asp-items="ViewBag.GrupaId"
+                                disabled="@(!jeAdmin)">
+                            <option value="">Nije dodijeljena grupa</option>
+                        </select>
+
+                        @if (!jeAdmin)
+                        {
+                            <input type="hidden" asp-for="GrupaId" />
+                        }
+
+                        <span asp-validation-for="GrupaId" class="text-danger"></span>
+                    </div>
+
+                    <div class="child-form-group">
+                        <label asp-for="RoditeljId">Roditelj</label>
+
+                        <select asp-for="RoditeljId"
+                                asp-items="ViewBag.RoditeljId"
+                                disabled="@(!jeAdmin)">
+                            <option value="">Nije dodijeljen roditelj</option>
+                        </select>
+
+                        @if (!jeAdmin)
+                        {
+                            <input type="hidden" asp-for="RoditeljId" />
+                        }
+
+                        <span asp-validation-for="RoditeljId" class="text-danger"></span>
+                    </div>
+
+                    <div class="child-form-group full-child-width">
+                        <label asp-for="DodatnaNapomena">Dodatna napomena</label>
+                        <textarea asp-for="DodatnaNapomena"
+                                  rows="4"
+                                  placeholder="Unesite dodatne napomene o djetetu."
+                                  readonly="@(!jeRoditelj)"></textarea>
+                        <span asp-validation-for="DodatnaNapomena" class="text-danger"></span>
+                    </div>
+
+                    <div class="child-checkbox-box">
+                        @if (jeAdmin)
+                        {
+                            <label>
+                                <input asp-for="Aktivno" />
+                                Profil djeteta je aktivan
+                            </label>
+                        }
+                        else
+                        {
+                            <label>
+                                <input asp-for="Aktivno" disabled />
+                                Profil djeteta je aktivan
+                            </label>
+
+                            <input type="hidden" asp-for="Aktivno" />
+                        }
+                    </div>
+
+                    <div class="child-create-actions">
+                        <a asp-action="Index" class="child-cancel-button">
+                            Odustani
+                        </a>
+
+                        <button type="submit" class="child-save-button">
+                            Sačuvaj izmjene
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+        </form>
+
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

@@ -1,0 +1,108 @@
+@model EVrtic.Models.Dijete
+
+@{
+    ViewData["Title"] = "Obriši dijete";
+}
+
+<div class="child-delete-page">
+    <div class="child-delete-card">
+
+        <div class="child-delete-header">
+            <div>
+                <h1>Obriši dijete</h1>
+                <p>Provjerite podatke prije brisanja profila djeteta iz sistema.</p>
+            </div>
+
+            <a asp-action="Index" class="child-delete-back">
+                ← Nazad na djecu
+            </a>
+        </div>
+
+        <div class="child-delete-content">
+
+            <div class="child-delete-warning">
+                <div class="child-delete-icon">⚠️</div>
+
+                <h2>Da li ste sigurni?</h2>
+
+                <p>
+                    Ova akcija će obrisati profil djeteta iz sistema. Prije brisanja provjerite
+                    da li je profil povezan sa dnevnim izvještajima, evidencijama ili sažecima.
+                </p>
+            </div>
+
+            <div class="child-delete-info">
+
+                <div class="child-delete-item">
+                    <span>👶</span>
+                    <div>
+                        <small>Ime i prezime</small>
+                        <strong>@Model.ImePrezime</strong>
+                    </div>
+                </div>
+
+                <div class="child-delete-item">
+                    <span>🔑</span>
+                    <div>
+                        <small>Identifikacioni kod</small>
+                        <strong>@Model.IdentifikacioniKod</strong>
+                    </div>
+                </div>
+
+                <div class="child-delete-item">
+                    <span>🏫</span>
+                    <div>
+                        <small>Grupa</small>
+                        <strong>
+                            @(Model.Grupa != null ? Model.Grupa.ImeGrupe : "Nije dodijeljena")
+                        </strong>
+                    </div>
+                </div>
+
+                <div class="child-delete-item">
+                    <span>👨‍👩‍👧</span>
+                    <div>
+                        <small>Roditelj</small>
+                        <strong>
+                            @(Model.Roditelj != null ? Model.Roditelj.Email : "Nije dodijeljen")
+                        </strong>
+                    </div>
+                </div>
+
+                <div class="child-delete-item">
+                    <span>✅</span>
+                    <div>
+                        <small>Status profila</small>
+                        <strong>
+                            @(Model.Aktivno ? "Aktivan" : "Neaktivan")
+                        </strong>
+                    </div>
+                </div>
+
+                <div class="child-delete-note">
+                    <small>Dodatna napomena</small>
+                    <p>
+                        @(string.IsNullOrWhiteSpace(Model.DodatnaNapomena)
+                            ? "Nema dodatnih napomena."
+                            : Model.DodatnaNapomena)
+                    </p>
+                </div>
+
+                <form asp-action="Delete" method="post" class="child-delete-actions">
+                    <input type="hidden" asp-for="Id" />
+
+                    <a asp-action="Index" class="child-delete-cancel">
+                        Odustani
+                    </a>
+
+                    <button type="submit" class="child-delete-confirm">
+                        Obriši dijete
+                    </button>
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+</div>

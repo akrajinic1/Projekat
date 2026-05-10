@@ -1,0 +1,108 @@
+@model IEnumerable<EVrtic.Models.Dijete>
+
+@{
+    ViewData["Title"] = "Djeca";
+}
+
+<div class="child-page">
+    <div class="child-card">
+
+        <div class="child-header">
+            <div>
+                <h1>Djeca</h1>
+                <p>Pregled profila djece, pripadajućih grupa i povezanih roditelja.</p>
+            </div>
+
+            <a asp-action="Create" class="child-add-button">
+                + Novo dijete
+            </a>
+        </div>
+
+        @if (!Model.Any())
+        {
+            <div class="child-empty">
+                <div class="child-empty-icon">👧</div>
+                <h2>Nema unesene djece</h2>
+                <p>Trenutno ne postoji nijedan profil djeteta u sistemu.</p>
+
+                <a asp-action="Create" class="child-empty-button">
+                    Dodaj prvo dijete
+                </a>
+            </div>
+        }
+        else
+        {
+            <div class="child-grid">
+                @foreach (var item in Model)
+                {
+                    <div class="child-list-card">
+
+                        <div class="child-list-top">
+                            <div class="child-avatar-card">👶</div>
+
+                            <div>
+                                <h3>@item.ImePrezime</h3>
+                                <p>
+                                    @(item.Aktivno ? "Aktivan profil" : "Neaktivan profil")
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="child-info-box">
+                            <span>🔑</span>
+                            <div>
+                                <small>Identifikacioni kod</small>
+                                <strong>@item.IdentifikacioniKod</strong>
+                            </div>
+                        </div>
+
+                        <div class="child-info-box">
+                            <span>🏫</span>
+                            <div>
+                                <small>Grupa</small>
+                                <strong>
+                                    @(item.Grupa != null ? item.Grupa.ImeGrupe : "Nije dodijeljena")
+                                </strong>
+                            </div>
+                        </div>
+
+                        <div class="child-info-box">
+                            <span>👨‍👩‍👧</span>
+                            <div>
+                                <small>Roditelj</small>
+                                <strong>
+                                    @(item.Roditelj != null ? item.Roditelj.Email : "Nije dodijeljen")
+                                </strong>
+                            </div>
+                        </div>
+
+                        <div class="child-note">
+                            <small>Dodatna napomena</small>
+                            <p>
+                                @(string.IsNullOrWhiteSpace(item.DodatnaNapomena)
+                                    ? "Nema dodatnih napomena."
+                                    : item.DodatnaNapomena)
+                            </p>
+                        </div>
+
+                        <div class="child-actions">
+                            <a asp-action="Details" asp-route-id="@item.Id" class="child-details">
+                                Detalji
+                            </a>
+
+                            <a asp-action="Edit" asp-route-id="@item.Id" class="child-edit">
+                                Uredi
+                            </a>
+
+                            <a asp-action="Delete" asp-route-id="@item.Id" class="child-delete">
+                                Obriši
+                            </a>
+                        </div>
+
+                    </div>
+                }
+            </div>
+        }
+
+    </div>
+</div>

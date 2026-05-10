@@ -1,0 +1,79 @@
+@model IEnumerable<EVrtic.Models.Grupa>
+
+@{
+    ViewData["Title"] = "Grupe";
+}
+
+<div class="group-page">
+    <div class="group-card">
+
+        <div class="group-header">
+            <div>
+                <h1>Grupe</h1>
+                <p>Pregled svih grupa u vrtiću i pripadajućih odgajatelja.</p>
+            </div>
+
+            <a asp-action="Create" class="group-add-button">
+                + Nova grupa
+            </a>
+        </div>
+
+        @if (!Model.Any())
+        {
+            <div class="group-empty">
+                <div class="group-empty-icon">🏫</div>
+                <h2>Nema unesenih grupa</h2>
+                <p>Trenutno ne postoji nijedna grupa u sistemu.</p>
+
+                <a asp-action="Create" class="group-empty-button">
+                    Kreiraj prvu grupu
+                </a>
+            </div>
+        }
+        else
+        {
+            <div class="group-grid">
+                @foreach (var item in Model)
+                {
+                    <div class="group-list-card">
+
+                        <div class="group-list-top">
+                            <div class="group-icon">🏫</div>
+
+                            <div>
+                                <h3>@item.ImeGrupe</h3>
+                                <p>Vrtićka grupa</p>
+                            </div>
+                        </div>
+
+                        <div class="group-info-box">
+                            <span>👩‍🏫</span>
+                            <div>
+                                <small>Odgajatelj</small>
+                                <strong>
+                                    @(item.Odgajatelj != null ? item.Odgajatelj.Email : "Nije dodijeljen")
+                                </strong>
+                            </div>
+                        </div>
+
+                        <div class="group-actions">
+                            <a asp-action="Details" asp-route-id="@item.Id" class="group-details">
+                                Detalji
+                            </a>
+
+                            <a asp-action="Edit" asp-route-id="@item.Id" class="group-edit">
+                                Uredi
+                            </a>
+
+                            <a asp-action="Delete" asp-route-id="@item.Id" class="group-delete">
+                                Obriši
+                            </a>
+                        </div>
+
+                    </div>
+                }
+            </div>
+        }
+
+    </div>
+</div>

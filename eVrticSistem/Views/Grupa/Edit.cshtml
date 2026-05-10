@@ -1,0 +1,75 @@
+@model EVrtic.Models.Grupa
+
+@{
+    ViewData["Title"] = "Uredi grupu";
+}
+
+<div class="group-create-page">
+    <div class="group-create-card">
+
+        <div class="group-create-header">
+            <div>
+                <h1>Uredi grupu</h1>
+                <p>Izmijenite naziv grupe ili dodijeljenog odgajatelja.</p>
+            </div>
+
+            <a asp-action="Index" class="group-create-back">
+                ← Nazad na grupe
+            </a>
+        </div>
+
+        <form asp-action="Edit" method="post" class="group-create-form">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <input type="hidden" asp-for="Id" />
+
+            <div class="group-form-grid">
+
+                <div class="group-form-illustration">
+                    <div class="group-form-icon">✏️</div>
+                    <h2>Uređivanje grupe</h2>
+                    <p>
+                        Ovdje možete promijeniti naziv postojeće grupe i odabrati
+                        odgajatelja koji je zadužen za tu grupu.
+                    </p>
+                </div>
+
+                <div class="group-form-fields">
+
+                    <div class="group-form-group">
+                        <label asp-for="ImeGrupe">Naziv grupe</label>
+                        <input asp-for="ImeGrupe" placeholder="npr. Leptirići" />
+                        <span asp-validation-for="ImeGrupe" class="text-danger"></span>
+                    </div>
+
+                    <div class="group-form-group">
+                        <label asp-for="OdgajateljId">Odgajatelj</label>
+                        <select asp-for="OdgajateljId" asp-items="ViewBag.OdgajateljId">
+                            <option value="">Odaberite odgajatelja</option>
+                        </select>
+                        <span asp-validation-for="OdgajateljId" class="text-danger"></span>
+                    </div>
+
+                    <div class="group-create-actions">
+                        <a asp-action="Index" class="group-cancel-button">
+                            Odustani
+                        </a>
+
+                        <button type="submit" class="group-save-button">
+                            Sačuvaj izmjene
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+        </form>
+
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

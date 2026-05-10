@@ -1,0 +1,92 @@
+@model EVrtic.Models.Korisnik
+
+@{
+    ViewData["Title"] = "Obriši korisnika";
+}
+
+<div class="user-delete-page">
+    <div class="user-delete-card">
+
+        <div class="user-delete-header">
+            <div>
+                <h1>Obriši korisnika</h1>
+                <p>Provjerite podatke prije brisanja korisničkog naloga iz sistema.</p>
+            </div>
+
+            <a asp-action="Index" class="user-delete-back">
+                ← Nazad na korisnike
+            </a>
+        </div>
+
+        <div class="user-delete-content">
+
+            <div class="user-delete-warning">
+                <div class="user-delete-icon">⚠️</div>
+
+                <h2>Da li ste sigurni?</h2>
+
+                <p>
+                    Ova akcija će obrisati korisnički nalog iz sistema. Prije brisanja provjerite
+                    da li je korisnik povezan sa djetetom, grupom ili drugim podacima.
+                </p>
+            </div>
+
+            <div class="user-delete-info">
+
+                <div class="user-delete-item">
+                    <span>👤</span>
+                    <div>
+                        <small>Ime i prezime</small>
+                        <strong>@Model.ImePrezime</strong>
+                    </div>
+                </div>
+
+                <div class="user-delete-item">
+                    <span>✉️</span>
+                    <div>
+                        <small>Email</small>
+                        <strong>@Model.Email</strong>
+                    </div>
+                </div>
+
+                <div class="user-delete-item">
+                    <span>🧩</span>
+                    <div>
+                        <small>Uloga</small>
+                        <strong>@Model.Uloga</strong>
+                    </div>
+                </div>
+
+                <div class="user-delete-item">
+                    <span>✅</span>
+                    <div>
+                        <small>Status naloga</small>
+                        <strong>@Model.StatusNaloga</strong>
+                    </div>
+                </div>
+
+                <div class="user-delete-note">
+                    <span>🔒</span>
+                    <p>
+                        Lozinka se ne prikazuje iz sigurnosnih razloga.
+                    </p>
+                </div>
+
+                <form asp-action="Delete" method="post" class="user-delete-actions">
+                    <input type="hidden" asp-for="Id" />
+
+                    <a asp-action="Index" class="user-delete-cancel">
+                        Odustani
+                    </a>
+
+                    <button type="submit" class="user-delete-confirm">
+                        Obriši korisnika
+                    </button>
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+</div>

@@ -1,0 +1,92 @@
+@model EVrtic.Models.Odgajatelj
+@using EVrtic.Models
+
+@{
+    ViewData["Title"] = "Uredi odgajatelja";
+}
+
+<div class="teacher-edit-page">
+    <div class="teacher-edit-card">
+
+        <div class="teacher-edit-header">
+            <div>
+                <h1>Uredi odgajatelja</h1>
+                <p>Izmijenite osnovne podatke odgajateljskog profila i status naloga.</p>
+            </div>
+
+            <a asp-action="Index" class="teacher-edit-back">
+                ← Nazad na odgajatelje
+            </a>
+        </div>
+
+        <form asp-action="Edit" method="post" class="teacher-edit-form">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <input type="hidden" asp-for="Id" />
+            <input type="hidden" asp-for="LozinkaHash" />
+            <input type="hidden" asp-for="Uloga" />
+
+            <div class="teacher-edit-grid">
+
+                <div class="teacher-edit-illustration">
+                    <div class="teacher-edit-icon">👩‍🏫</div>
+                    <h2>Odgajateljski profil</h2>
+                    <p>
+                        Ovdje se uređuju osnovni podaci odgajatelja.
+                        Grupa se dodjeljuje posebno kroz modul grupa.
+                    </p>
+                </div>
+
+                <div class="teacher-edit-fields">
+
+                    <div class="teacher-edit-group">
+                        <label asp-for="ImePrezime">Ime i prezime</label>
+                        <input asp-for="ImePrezime" placeholder="Unesite ime i prezime" />
+                        <span asp-validation-for="ImePrezime" class="text-danger"></span>
+                    </div>
+
+                    <div class="teacher-edit-group">
+                        <label asp-for="Email">Email</label>
+                        <input asp-for="Email" placeholder="Unesite email adresu" />
+                        <span asp-validation-for="Email" class="text-danger"></span>
+                    </div>
+
+                    <div class="teacher-edit-group">
+                        <label asp-for="StatusNaloga">Status naloga</label>
+                        <select asp-for="StatusNaloga" asp-items="Html.GetEnumSelectList<StatusNaloga>()">
+                            <option value="">Odaberite status naloga</option>
+                        </select>
+                        <span asp-validation-for="StatusNaloga" class="text-danger"></span>
+                    </div>
+
+                    <div class="teacher-password-note">
+                        <span>🔒</span>
+                        <p>
+                            Lozinka se ne prikazuje iz sigurnosnih razloga.
+                            Promjena lozinke treba biti posebna funkcionalnost.
+                        </p>
+                    </div>
+
+                    <div class="teacher-edit-actions">
+                        <a asp-action="Index" class="teacher-edit-cancel">
+                            Odustani
+                        </a>
+
+                        <button type="submit" class="teacher-edit-save">
+                            Sačuvaj izmjene
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+        </form>
+
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

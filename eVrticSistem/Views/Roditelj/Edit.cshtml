@@ -1,0 +1,92 @@
+@model EVrtic.Models.Roditelj
+@using EVrtic.Models
+
+@{
+    ViewData["Title"] = "Uredi roditelja";
+}
+
+<div class="parent-edit-page">
+    <div class="parent-edit-card">
+
+        <div class="parent-edit-header">
+            <div>
+                <h1>Uredi roditelja</h1>
+                <p>Izmijenite osnovne podatke roditeljskog profila i status naloga.</p>
+            </div>
+
+            <a asp-action="Index" class="parent-edit-back">
+                ← Nazad na roditelje
+            </a>
+        </div>
+
+        <form asp-action="Edit" method="post" class="parent-edit-form">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <input type="hidden" asp-for="Id" />
+            <input type="hidden" asp-for="LozinkaHash" />
+            <input type="hidden" asp-for="Uloga" />
+
+            <div class="parent-edit-grid">
+
+                <div class="parent-edit-illustration">
+                    <div class="parent-edit-icon">👨‍👩‍👧</div>
+                    <h2>Roditeljski profil</h2>
+                    <p>
+                        Ovdje se uređuju osnovni podaci roditelja. Lozinka se ne prikazuje,
+                        a uloga ostaje roditelj.
+                    </p>
+                </div>
+
+                <div class="parent-edit-fields">
+
+                    <div class="parent-edit-group">
+                        <label asp-for="ImePrezime">Ime i prezime</label>
+                        <input asp-for="ImePrezime" placeholder="Unesite ime i prezime" />
+                        <span asp-validation-for="ImePrezime" class="text-danger"></span>
+                    </div>
+
+                    <div class="parent-edit-group">
+                        <label asp-for="Email">Email</label>
+                        <input asp-for="Email" placeholder="Unesite email adresu" />
+                        <span asp-validation-for="Email" class="text-danger"></span>
+                    </div>
+
+                    <div class="parent-edit-group">
+                        <label asp-for="StatusNaloga">Status naloga</label>
+                        <select asp-for="StatusNaloga" asp-items="Html.GetEnumSelectList<StatusNaloga>()">
+                            <option value="">Odaberite status naloga</option>
+                        </select>
+                        <span asp-validation-for="StatusNaloga" class="text-danger"></span>
+                    </div>
+
+                    <div class="parent-password-note">
+                        <span>🔒</span>
+                        <p>
+                            Lozinka se ne prikazuje iz sigurnosnih razloga.
+                            Promjena lozinke treba biti posebna funkcionalnost.
+                        </p>
+                    </div>
+
+                    <div class="parent-edit-actions">
+                        <a asp-action="Index" class="parent-edit-cancel">
+                            Odustani
+                        </a>
+
+                        <button type="submit" class="parent-edit-save">
+                            Sačuvaj izmjene
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+        </form>
+
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

@@ -1,0 +1,411 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|c:\\users\\home\\source\\repos\\evrticsistem\\controllers\\dijetecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|solutionrelative:controllers\\dijetecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|c:\\users\\home\\source\\repos\\evrticsistem\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|c:\\users\\home\\source\\repos\\evrticsistem\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|c:\\users\\home\\source\\repos\\evrticsistem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|c:\\users\\home\\source\\repos\\evrticsistem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|c:\\users\\home\\source\\repos\\evrticsistem\\controllers\\korisnikcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|solutionrelative:controllers\\korisnikcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|c:\\users\\home\\source\\repos\\evrticsistem\\models\\korisnik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|solutionrelative:models\\korisnik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Migrations\\20260510175002_DijeteOptionalFields.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260510175002_DijeteOptionalFields.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|c:\\users\\home\\source\\repos\\evrticsistem\\models\\dijete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|solutionrelative:models\\dijete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|c:\\users\\home\\source\\repos\\evrticsistem\\views\\odgajatelj\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|solutionrelative:views\\odgajatelj\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|c:\\users\\home\\source\\repos\\evrticsistem\\views\\odgajatelj\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|solutionrelative:views\\odgajatelj\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|c:\\users\\home\\source\\repos\\evrticsistem\\views\\odgajatelj\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|solutionrelative:views\\odgajatelj\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|c:\\users\\home\\source\\repos\\evrticsistem\\views\\odgajatelj\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|solutionrelative:views\\odgajatelj\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|c:\\users\\home\\source\\repos\\evrticsistem\\views\\odgajatelj\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|solutionrelative:views\\odgajatelj\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|c:\\users\\home\\source\\repos\\evrticsistem\\views\\korisnik\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|solutionrelative:views\\korisnik\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|c:\\users\\home\\source\\repos\\evrticsistem\\views\\korisnik\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|solutionrelative:views\\korisnik\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|c:\\users\\home\\source\\repos\\evrticsistem\\views\\korisnik\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|solutionrelative:views\\korisnik\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|c:\\users\\home\\source\\repos\\evrticsistem\\views\\korisnik\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|solutionrelative:views\\korisnik\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|c:\\users\\home\\source\\repos\\evrticsistem\\views\\roditelj\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|solutionrelative:views\\roditelj\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|c:\\users\\home\\source\\repos\\evrticsistem\\views\\obavijest\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|solutionrelative:views\\obavijest\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|c:\\users\\home\\source\\repos\\evrticsistem\\views\\dijete\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|solutionrelative:views\\dijete\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|c:\\users\\home\\source\\repos\\evrticsistem\\views\\dijete\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|solutionrelative:views\\dijete\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|c:\\users\\home\\source\\repos\\evrticsistem\\views\\dijete\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A8A021D1-A2EC-CA75-F860-25B841A94E1D}|eVrticSistem.csproj|solutionrelative:views\\dijete\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAFMAAAAAAAAAAADwv2MAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-10T17:55:00.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAADwvzIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T17:54:22.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAHQAAAAAAAAAAADwv4QAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T17:53:09.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "KorisnikController.cs",
+              "DocumentMoniker": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Controllers\\KorisnikController.cs",
+              "RelativeDocumentMoniker": "Controllers\\KorisnikController.cs",
+              "ToolTip": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Controllers\\KorisnikController.cs",
+              "RelativeToolTip": "Controllers\\KorisnikController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAQwPMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T17:51:43.315Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "wwwroot\\css\\site.css",
+              "ViewState": "AgIAAHkZAAAAAAAAAAAmwIUZAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-10T17:40:14.977Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DijeteController.cs",
+              "DocumentMoniker": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Controllers\\DijeteController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DijeteController.cs",
+              "ToolTip": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Controllers\\DijeteController.cs",
+              "RelativeToolTip": "Controllers\\DijeteController.cs",
+              "ViewState": "AgIAAK4AAAAAAAAAAAAmwMcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T17:45:37.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Korisnik.cs",
+              "DocumentMoniker": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Models\\Korisnik.cs",
+              "RelativeDocumentMoniker": "Models\\Korisnik.cs",
+              "ToolTip": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Models\\Korisnik.cs",
+              "RelativeToolTip": "Models\\Korisnik.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAkwCAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T17:51:12.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20260510175002_DijeteOptionalFields.cs",
+              "DocumentMoniker": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Migrations\\20260510175002_DijeteOptionalFields.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260510175002_DijeteOptionalFields.cs",
+              "ToolTip": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Migrations\\20260510175002_DijeteOptionalFields.cs",
+              "RelativeToolTip": "Migrations\\20260510175002_DijeteOptionalFields.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T17:50:02.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Dijete.cs",
+              "DocumentMoniker": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Models\\Dijete.cs",
+              "RelativeDocumentMoniker": "Models\\Dijete.cs",
+              "ToolTip": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Models\\Dijete.cs",
+              "RelativeToolTip": "Models\\Dijete.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwA8AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T17:48:08.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Views\\Odgajatelj\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Odgajatelj\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Views\\Odgajatelj\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Odgajatelj\\Delete.cshtml",
+              "ViewState": "AgIAAEsAAAAAAAAAAADwv1sAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-10T17:41:40.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Views\\Odgajatelj\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Odgajatelj\\Details.cshtml",
+              "ToolTip": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Views\\Odgajatelj\\Details.cshtml",
+              "RelativeToolTip": "Views\\Odgajatelj\\Details.cshtml",
+              "ViewState": "AgIAAEUAAAAAAAAAAADwv1UAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-10T17:40:41.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Views\\Odgajatelj\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Odgajatelj\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Views\\Odgajatelj\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Odgajatelj\\Edit.cshtml",
+              "ViewState": "AgIAAEkAAAAAAAAAAADwv1sAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-10T17:39:49.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Views\\Odgajatelj\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Odgajatelj\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Views\\Odgajatelj\\Index.cshtml",
+              "RelativeToolTip": "Views\\Odgajatelj\\Index.cshtml",
+              "ViewState": "AgIAAEUAAAAAAAAAAADwv1UAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-10T17:39:11.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Views\\Odgajatelj\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Odgajatelj\\Create.cshtml",
+              "ToolTip": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Views\\Odgajatelj\\Create.cshtml",
+              "RelativeToolTip": "Views\\Odgajatelj\\Create.cshtml",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAADcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-10T17:32:05.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Views\\Korisnik\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Korisnik\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Views\\Korisnik\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Korisnik\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-10T17:38:13.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Views\\Korisnik\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Korisnik\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Views\\Korisnik\\Index.cshtml",
+              "RelativeToolTip": "Views\\Korisnik\\Index.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-10T17:33:45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Views\\Roditelj\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Roditelj\\Create.cshtml",
+              "ToolTip": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Views\\Roditelj\\Create.cshtml",
+              "RelativeToolTip": "Views\\Roditelj\\Create.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAADwvzcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-10T17:33:17.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Views\\Obavijest\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Obavijest\\Create.cshtml",
+              "ToolTip": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Views\\Obavijest\\Create.cshtml",
+              "RelativeToolTip": "Views\\Obavijest\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-10T17:31:59.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Views\\Korisnik\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Korisnik\\Details.cshtml",
+              "ToolTip": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Views\\Korisnik\\Details.cshtml",
+              "RelativeToolTip": "Views\\Korisnik\\Details.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-10T17:31:54.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Views\\Korisnik\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Korisnik\\Create.cshtml",
+              "ToolTip": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Views\\Korisnik\\Create.cshtml",
+              "RelativeToolTip": "Views\\Korisnik\\Create.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-10T17:30:45.215Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Views\\Dijete\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Dijete\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Views\\Dijete\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Dijete\\Edit.cshtml",
+              "ViewState": "AgIAAH0AAAAAAAAAAADwv48AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-10T17:25:55.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Views\\Dijete\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Dijete\\Details.cshtml",
+              "ToolTip": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Views\\Dijete\\Details.cshtml",
+              "RelativeToolTip": "Views\\Dijete\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-10T17:25:54.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Views\\Dijete\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Dijete\\Create.cshtml",
+              "ToolTip": "C:\\Users\\HOME\\source\\repos\\eVrticSistem\\Views\\Dijete\\Create.cshtml",
+              "RelativeToolTip": "Views\\Dijete\\Create.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAADwv0gAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-10T17:25:49.284Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
